@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <link rel="stylesheet" href="styles.css" />
+    <title>Dashboard</title>
+</head>
+<body>
+    <header>
+        <nav id="nav-bar" aria-label="Primary navigation">
+            <div class="container nav-container">
+                <button id="nav-toggle" aria-expanded="false" aria-controls="primary-nav">☰ <span class="visually-hidden">Toggle navigation</span></button>
+                <ul id="primary-nav" class="nav-links" role="menu">
+                    <li role="none"><a role="menuitem" href="#home">Home</a></li>
+                    <li role="none"><a role="menuitem" href="#about">About</a></li>
+                    <li role="none"><a role="menuitem" href="#services">Services</a></li>
+                    <li role="none"><a role="menuitem" href="#contact">Contact</a></li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+
+    <main class="pages">
+        <!-- Home/Dashboard Page (default active) -->
+        <section id="home" class="home-page active">
+            <div class="container">
+                <div class="dashboard-grid">
+                    <div class="box top">search bar</div>
+                    <div class="box top">category</div>
+                    <div class="box top">stocks or profit</div>
+                    <div class="box big">big</div>
+                    <div class="box small">doughnut graph</div>
+                    <div class="box small">bar graph</div>
+                    <div class="box small">line graph</div>
+                    <div class="box small">pie chart</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Page -->
+        <section id="about" class="about-page">
+            <div class="container">
+                <article class="about-content">
+                    <div class="left-row">
+                        <h1>Hello we are "COMPANY"</h1>
+                        <p>The key metric of whether you've succeeded is what fraction of your employees use that dashboard every day.</p>
+                    </div>
+                    <div class="right-row">
+                        <img src="" alt="Company Logo" />
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <!-- Services Page -->
+        <section id="services" class="service-page">
+            <div class="container">
+                <div class="service-grid">
+                    <article class="service-card">
+                        <img src="" alt="Service One" />
+                        <h2>Service One</h2>
+                        <p>Description of Service One.</p>
+                    </article>
+                    <article class="service-card">
+                        <img src="" alt="Service Two" />
+                        <h2>Service Two</h2>
+                        <p>Description of Service Two.</p>
+                    </article>
+                    <article class="service-card">
+                        <img src="" alt="Service Three" />
+                        <h2>Service Three</h2>
+                        <p>Description of Service Three.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Page -->
+        <section id="contact" class="contact-page">
+            <div class="container">2
+                <form action="" method="POST">
+                    <div class="form-group">
+                        <label for="name">Name:</label>
+                        <input type="text" id="name" name="name" required />
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email:</label>
+                        <input type="email" id="email" name="email" required />
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Message:</label>
+                        <textarea id="message" name="message" required></textarea>
+                    </div>
+                    <button type="submit">Submit</button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <script src="app.js"></script>
+</body>
+</html>
