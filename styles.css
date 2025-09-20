@@ -63,7 +63,7 @@ main.pages {
 /* == Dashboard == */
 .dashboard-grid {
     display: grid;
-    grid-template-columns: 2fr 1fr 1fr;
+    grid-template-columns: 2.8fr 1fr 1fr;
     grid-template-rows: 48px 1fr 1fr;
     grid-auto-rows: auto;
     gap: 10px;
